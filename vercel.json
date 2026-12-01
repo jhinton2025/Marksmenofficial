@@ -17,6 +17,14 @@
     {
       "source": "/api/custom-order",
       "destination": "/api"
+    },
+    {
+      "source": "/api/checkout/create",
+      "destination": "/api"
+    },
+    {
+      "source": "/api/checkout/status",
+      "destination": "/api"
     }
   ]
 }
