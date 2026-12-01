@@ -11,19 +11,7 @@
       "destination": "/api"
     },
     {
-      "source": "/api/contact",
-      "destination": "/api"
-    },
-    {
-      "source": "/api/custom-order",
-      "destination": "/api"
-    },
-    {
-      "source": "/api/checkout/create",
-      "destination": "/api"
-    },
-    {
-      "source": "/api/checkout/status",
+      "source": "/api/:path*",
       "destination": "/api"
     }
   ]
